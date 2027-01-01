@@ -1,4 +1,4 @@
-# Suwatte
+# Suwatte (Testflight version)
 
 Suwatte is an ad-free, open source & feature-rich comic/manga reader for iOS. 
 
